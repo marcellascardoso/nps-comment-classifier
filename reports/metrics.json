@@ -1,0 +1,7 @@
+{
+  "n_comments": 5000,
+  "model_accuracy": 0.891,
+  "coverage": 0.8594,
+  "automated_accuracy": 0.9818478007912497,
+  "sent_to_manual_review": 703
+}

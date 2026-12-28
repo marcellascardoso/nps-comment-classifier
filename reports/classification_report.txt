@@ -1,0 +1,13 @@
+              precision    recall  f1-score   support
+
+ atendimento       0.84      0.90      0.87       706
+    cobranca       0.89      0.88      0.89       713
+    conteudo       0.92      0.90      0.91       716
+   estrutura       0.86      0.89      0.87       734
+  plataforma       0.94      0.89      0.92       723
+      prazos       0.95      0.89      0.92       709
+       preco       0.86      0.88      0.87       699
+
+    accuracy                           0.89      5000
+   macro avg       0.89      0.89      0.89      5000
+weighted avg       0.89      0.89      0.89      5000
